@@ -3,6 +3,8 @@
 ## Due: Monday, December 01, 2025 at 11:59 PM
 ## Add your full name and Lehigh email address to this README!
 
+Monica Fornaszewski- mof226@lehigh.edu
+
 Build a simplified e-commerce web application using React, Express, and PostgreSQL. This project will implement core shopping functionality, including product listings, product details, a shopping cart, and a simulated checkout process.  Feel free to use the [Material UI Component Library](https://mui.com/material-ui/) and the [Material React Table](https://www.material-react-table.com/) library.
 
 ### Project Requirements

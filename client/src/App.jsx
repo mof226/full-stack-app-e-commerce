@@ -1,5 +1,5 @@
-
 import './App.css'
+import { Link } from 'react-router-dom'
 import { useCart } from './context/CartContext.jsx' 
 
 function App() {
@@ -7,11 +7,11 @@ function App() {
 
   return (
     <div>
-    <h1>Welcome to your landing page of your shop</h1>
+    <h1>Welcome to our shop</h1>
     <nav style={{ marginTop: '20px' }}>
-        <a href="/" style={{ marginRight: '15px' }}>Home</a>
-        <a href="/products" style={{ marginRight: '15px' }}>Products</a>
-        <a href="/cart">Cart ({cartCount})</a> 
+        <Link to="/" style={{ marginRight: '15px' }}>Home</Link>
+        <Link to="/products" style={{ marginRight: '15px' }}>Products</Link>
+        <Link to="/cart">Cart ({cartCount})</Link>
     </nav>
 </div>
   )

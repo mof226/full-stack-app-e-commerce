@@ -4,7 +4,7 @@ import { useCart } from '../context/CartContext.jsx'
 
 export default function Checkout() {
     const navigate = useNavigate()
-    const { cart, clearCart } = useCart()
+    const { cart, cartCount, clearCart } = useCart()
     const [name, setName] = useState('')
     const [email, setEmail] = useState('')
     const [address, setAddress] = useState('')
@@ -49,7 +49,7 @@ export default function Checkout() {
             
             {/* Order Info */}
             <div style={{ background: '#f5f5f5', padding: '15px', marginBottom: '20px' }}>
-                <p>Items: {cart.length}</p>
+                <p>Items: {cartCount}</p>
             </div>
 
             {/* Form */}
